@@ -56,7 +56,7 @@ export function buildChampionListText(): string {
             ? c.description.slice(0, 80) + '…'
             : c.description;
           const subClass = c.riotSubClass ? ` / 부역할군: ${c.riotSubClass}` : '';
-          return `  - ${c.koreanName}(${c.name}) [포지션: ${c.positions.join('/')}] [주역할군: ${c.riotClass}${subClass}] [imageId: ${c.imageId}] 난이도: ${c.difficulty} | ${desc}`;
+          return `  - ${c.koreanName}(${c.name}) [포지션: ${c.positions.join('/')}] [주역할군: ${c.riotClass}${subClass}] [성별: ${c.gender}] [imageId: ${c.imageId}] 난이도: ${c.difficulty} | ${desc}`;
         })
         .join('\n');
       return `[${position} 포지션]\n${list}`;

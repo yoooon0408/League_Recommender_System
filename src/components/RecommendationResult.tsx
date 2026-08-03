@@ -8,6 +8,13 @@ interface Props {
   onReset: () => void;
 }
 
+// 코드별 유형 이미지. 아직 준비되지 않은 코드는 비워두면 자동으로 생략됨
+const TYPE_IMAGE: Record<string, string> = {
+  MSCE: '/types/MSCE.PNG',
+  MTUE: '/types/MTUE.PNG',
+  RTCF: '/types/RTCF.PNG',
+};
+
 const CODE_MEANINGS: Record<string, { en: string; ko: string }> = {
   M: { en: 'Melee',   ko: '근접' },
   R: { en: 'Ranged',  ko: '원거리' },
@@ -220,6 +227,17 @@ export default function RecommendationResult({ recommendation, onReset }: Props)
             <p className="text-lol-gold-light text-2xl font-black leading-tight mb-3">
               {lolMbti.title}
             </p>
+            {/* 유형 이미지 */}
+            {TYPE_IMAGE[lolMbti.code] && (
+              <div className="mb-3 w-1/2 mx-auto rounded-xl overflow-hidden border border-lol-gold/40">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={TYPE_IMAGE[lolMbti.code]}
+                  alt={`${lolMbti.code} 유형 이미지`}
+                  className="w-full h-auto"
+                />
+              </div>
+            )}
             <p className="text-lol-text/75 text-sm leading-relaxed">{lolMbti.description}</p>
           </div>
         </div>

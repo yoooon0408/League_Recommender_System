@@ -3,6 +3,7 @@
     {
       "name": "Garen",
       "koreanName": "가렌",
+      "gender": "남성",
       "imageId": "Garen",
       "positions": [
         "탑"
@@ -27,6 +28,7 @@
     {
       "name": "Gangplank",
       "koreanName": "갱플랭크",
+      "gender": "남성",
       "imageId": "Gangplank",
       "positions": [
         "탑"
@@ -49,6 +51,7 @@
     {
       "name": "Gwen",
       "koreanName": "그웬",
+      "gender": "여성",
       "imageId": "Gwen",
       "positions": [
         "탑"
@@ -71,6 +74,7 @@
     {
       "name": "Gnar",
       "koreanName": "나르",
+      "gender": "남성",
       "imageId": "Gnar",
       "positions": [
         "탑"
@@ -95,6 +99,7 @@
     {
       "name": "Nasus",
       "koreanName": "나서스",
+      "gender": "남성",
       "imageId": "Nasus",
       "positions": [
         "탑"
@@ -118,6 +123,7 @@
     {
       "name": "Darius",
       "koreanName": "다리우스",
+      "gender": "남성",
       "imageId": "Darius",
       "positions": [
         "탑"
@@ -142,6 +148,7 @@
     {
       "name": "Rumble",
       "koreanName": "럼블",
+      "gender": "남성",
       "imageId": "Rumble",
       "positions": [
         "탑"
@@ -166,6 +173,7 @@
     {
       "name": "Renekton",
       "koreanName": "레넥톤",
+      "gender": "남성",
       "imageId": "Renekton",
       "positions": [
         "탑"
@@ -190,6 +198,7 @@
     {
       "name": "Riven",
       "koreanName": "리븐",
+      "gender": "여성",
       "imageId": "Riven",
       "positions": [
         "탑"
@@ -214,6 +223,7 @@
     {
       "name": "Malphite",
       "koreanName": "말파이트",
+      "gender": "남성",
       "imageId": "Malphite",
       "positions": [
         "탑"
@@ -238,6 +248,7 @@
     {
       "name": "Mordekaiser",
       "koreanName": "모데카이저",
+      "gender": "남성",
       "imageId": "Mordekaiser",
       "positions": [
         "탑"
@@ -262,6 +273,7 @@
     {
       "name": "Dr. Mundo",
       "koreanName": "문도 박사",
+      "gender": "남성",
       "imageId": "DrMundo",
       "positions": [
         "탑",
@@ -289,6 +301,7 @@
     {
       "name": "Poppy",
       "koreanName": "뽀삐",
+      "gender": "여성",
       "imageId": "Poppy",
       "positions": [
         "탑"
@@ -312,6 +325,7 @@
     {
       "name": "Sion",
       "koreanName": "사이온",
+      "gender": "남성",
       "imageId": "Sion",
       "positions": [
         "탑"
@@ -336,6 +350,7 @@
     {
       "name": "Sett",
       "koreanName": "세트",
+      "gender": "남성",
       "imageId": "Sett",
       "positions": [
         "탑"
@@ -360,6 +375,7 @@
     {
       "name": "Shen",
       "koreanName": "쉔",
+      "gender": "남성",
       "imageId": "Shen",
       "positions": [
         "탑"
@@ -382,6 +398,7 @@
     {
       "name": "Singed",
       "koreanName": "신지드",
+      "gender": "남성",
       "imageId": "Singed",
       "positions": [
         "탑"
@@ -406,6 +423,7 @@
     {
       "name": "Aatrox",
       "koreanName": "아트록스",
+      "gender": "남성",
       "imageId": "Aatrox",
       "positions": [
         "탑"
@@ -428,6 +446,7 @@
     {
       "name": "Ambessa",
       "koreanName": "암베사",
+      "gender": "여성",
       "imageId": "Ambessa",
       "positions": [
         "탑"
@@ -452,6 +471,7 @@
     {
       "name": "Ornn",
       "koreanName": "오른",
+      "gender": "남성",
       "imageId": "Ornn",
       "positions": [
         "탑"
@@ -474,6 +494,7 @@
     {
       "name": "Yorick",
       "koreanName": "요릭",
+      "gender": "남성",
       "imageId": "Yorick",
       "positions": [
         "탑"
@@ -497,6 +518,7 @@
     {
       "name": "Urgot",
       "koreanName": "우르곳",
+      "gender": "남성",
       "imageId": "Urgot",
       "positions": [
         "탑"
@@ -521,6 +543,7 @@
     {
       "name": "Irelia",
       "koreanName": "이렐리아",
+      "gender": "여성",
       "imageId": "Irelia",
       "positions": [
         "탑",
@@ -547,6 +570,7 @@
     {
       "name": "Illaoi",
       "koreanName": "일라오이",
+      "gender": "여성",
       "imageId": "Illaoi",
       "positions": [
         "탑"
@@ -571,6 +595,7 @@
     {
       "name": "Jax",
       "koreanName": "잭스",
+      "gender": "남성",
       "imageId": "Jax",
       "positions": [
         "탑",
@@ -596,6 +621,7 @@
     {
       "name": "Jayce",
       "koreanName": "제이스",
+      "gender": "남성",
       "imageId": "Jayce",
       "positions": [
         "탑"
@@ -619,6 +645,7 @@
     {
       "name": "Cho'Gath",
       "koreanName": "초가스",
+      "gender": "무성",
       "imageId": "Chogath",
       "positions": [
         "탑"
@@ -643,6 +670,7 @@
     {
       "name": "Camille",
       "koreanName": "카밀",
+      "gender": "여성",
       "imageId": "Camille",
       "positions": [
         "탑"
@@ -667,6 +695,7 @@
     {
       "name": "Kennen",
       "koreanName": "케넨",
+      "gender": "남성",
       "imageId": "Kennen",
       "positions": [
         "탑"
@@ -689,6 +718,7 @@
     {
       "name": "Kayle",
       "koreanName": "케일",
+      "gender": "여성",
       "imageId": "Kayle",
       "positions": [
         "탑"
@@ -712,6 +742,7 @@
     {
       "name": "Quinn",
       "koreanName": "퀸",
+      "gender": "여성",
       "imageId": "Quinn",
       "positions": [
         "탑"
@@ -736,6 +767,7 @@
     {
       "name": "K'Sante",
       "koreanName": "크산테",
+      "gender": "남성",
       "imageId": "KSante",
       "positions": [
         "탑"
@@ -760,6 +792,7 @@
     {
       "name": "Kled",
       "koreanName": "클레드",
+      "gender": "남성",
       "imageId": "Kled",
       "positions": [
         "탑"
@@ -781,6 +814,7 @@
     {
       "name": "Tryndamere",
       "koreanName": "트린다미어",
+      "gender": "남성",
       "imageId": "Tryndamere",
       "positions": [
         "탑"
@@ -805,6 +839,7 @@
     {
       "name": "Teemo",
       "koreanName": "티모",
+      "gender": "남성",
       "imageId": "Teemo",
       "positions": [
         "탑"
@@ -828,6 +863,7 @@
     {
       "name": "Fiora",
       "koreanName": "피오라",
+      "gender": "여성",
       "imageId": "Fiora",
       "positions": [
         "탑"
@@ -854,6 +890,7 @@
     {
       "name": "Gragas",
       "koreanName": "그라가스",
+      "gender": "남성",
       "imageId": "Gragas",
       "positions": [
         "정글",
@@ -881,6 +918,7 @@
     {
       "name": "Graves",
       "koreanName": "그레이브즈",
+      "gender": "남성",
       "imageId": "Graves",
       "positions": [
         "정글"
@@ -904,6 +942,7 @@
     {
       "name": "Nocturne",
       "koreanName": "녹턴",
+      "gender": "무성",
       "imageId": "Nocturne",
       "positions": [
         "정글"
@@ -929,6 +968,7 @@
     {
       "name": "Nunu & Willump",
       "koreanName": "누누와 윌럼프",
+      "gender": "남성",
       "imageId": "Nunu",
       "positions": [
         "정글"
@@ -954,6 +994,7 @@
     {
       "name": "Nidalee",
       "koreanName": "니달리",
+      "gender": "여성",
       "imageId": "Nidalee",
       "positions": [
         "정글"
@@ -979,6 +1020,7 @@
     {
       "name": "Diana",
       "koreanName": "다이애나",
+      "gender": "여성",
       "imageId": "Diana",
       "positions": [
         "정글",
@@ -1006,6 +1048,7 @@
     {
       "name": "Rammus",
       "koreanName": "람머스",
+      "gender": "남성",
       "imageId": "Rammus",
       "positions": [
         "정글"
@@ -1029,6 +1072,7 @@
     {
       "name": "Rek'Sai",
       "koreanName": "렉사이",
+      "gender": "무성",
       "imageId": "RekSai",
       "positions": [
         "정글"
@@ -1054,6 +1098,7 @@
     {
       "name": "Rengar",
       "koreanName": "렝가",
+      "gender": "남성",
       "imageId": "Rengar",
       "positions": [
         "정글",
@@ -1081,6 +1126,7 @@
     {
       "name": "Lee Sin",
       "koreanName": "리 신",
+      "gender": "남성",
       "imageId": "LeeSin",
       "positions": [
         "정글"
@@ -1105,6 +1151,7 @@
     {
       "name": "Lillia",
       "koreanName": "릴리아",
+      "gender": "여성",
       "imageId": "Lillia",
       "positions": [
         "정글"
@@ -1130,6 +1177,7 @@
     {
       "name": "Master Yi",
       "koreanName": "마스터 이",
+      "gender": "남성",
       "imageId": "MasterYi",
       "positions": [
         "정글"
@@ -1155,6 +1203,7 @@
     {
       "name": "Vi",
       "koreanName": "바이",
+      "gender": "여성",
       "imageId": "Vi",
       "positions": [
         "정글"
@@ -1180,6 +1229,7 @@
     {
       "name": "Belveth",
       "koreanName": "벨베스",
+      "gender": "여성",
       "imageId": "Belveth",
       "positions": [
         "정글"
@@ -1203,6 +1253,7 @@
     {
       "name": "Volibear",
       "koreanName": "볼리베어",
+      "gender": "남성",
       "imageId": "Volibear",
       "positions": [
         "정글",
@@ -1230,6 +1281,7 @@
     {
       "name": "Briar",
       "koreanName": "브라이어",
+      "gender": "여성",
       "imageId": "Briar",
       "positions": [
         "정글"
@@ -1255,6 +1307,7 @@
     {
       "name": "Viego",
       "koreanName": "비에고",
+      "gender": "남성",
       "imageId": "Viego",
       "positions": [
         "정글"
@@ -1280,6 +1333,7 @@
     {
       "name": "Shaco",
       "koreanName": "샤코",
+      "gender": "남성",
       "imageId": "Shaco",
       "positions": [
         "정글"
@@ -1303,6 +1357,7 @@
     {
       "name": "Sejuani",
       "koreanName": "세주아니",
+      "gender": "여성",
       "imageId": "Sejuani",
       "positions": [
         "정글"
@@ -1326,6 +1381,7 @@
     {
       "name": "Shyvana",
       "koreanName": "쉬바나",
+      "gender": "여성",
       "imageId": "Shyvana",
       "positions": [
         "정글"
@@ -1351,6 +1407,7 @@
     {
       "name": "Skarner",
       "koreanName": "스카너",
+      "gender": "무성",
       "imageId": "Skarner",
       "positions": [
         "정글"
@@ -1376,6 +1433,7 @@
     {
       "name": "Xin Zhao",
       "koreanName": "신 짜오",
+      "gender": "남성",
       "imageId": "XinZhao",
       "positions": [
         "정글"
@@ -1401,6 +1459,7 @@
     {
       "name": "Amumu",
       "koreanName": "아무무",
+      "gender": "남성",
       "imageId": "Amumu",
       "positions": [
         "정글",
@@ -1428,6 +1487,7 @@
     {
       "name": "Ivern",
       "koreanName": "아이번",
+      "gender": "남성",
       "imageId": "Ivern",
       "positions": [
         "정글"
@@ -1452,6 +1512,7 @@
     {
       "name": "Ekko",
       "koreanName": "에코",
+      "gender": "남성",
       "imageId": "Ekko",
       "positions": [
         "정글",
@@ -1479,6 +1540,7 @@
     {
       "name": "Elise",
       "koreanName": "엘리스",
+      "gender": "여성",
       "imageId": "Elise",
       "positions": [
         "정글"
@@ -1504,6 +1566,7 @@
     {
       "name": "Wukong",
       "koreanName": "오공",
+      "gender": "남성",
       "imageId": "MonkeyKing",
       "positions": [
         "정글",
@@ -1531,6 +1594,7 @@
     {
       "name": "Olaf",
       "koreanName": "올라프",
+      "gender": "남성",
       "imageId": "Olaf",
       "positions": [
         "정글",
@@ -1558,6 +1622,7 @@
     {
       "name": "Udyr",
       "koreanName": "우디르",
+      "gender": "남성",
       "imageId": "Udyr",
       "positions": [
         "정글"
@@ -1582,6 +1647,7 @@
     {
       "name": "Warwick",
       "koreanName": "워윅",
+      "gender": "남성",
       "imageId": "Warwick",
       "positions": [
         "정글"
@@ -1607,6 +1673,7 @@
     {
       "name": "Evelynn",
       "koreanName": "이블린",
+      "gender": "여성",
       "imageId": "Evelynn",
       "positions": [
         "정글"
@@ -1632,6 +1699,7 @@
     {
       "name": "Jarvan IV",
       "koreanName": "자르반 4세",
+      "gender": "남성",
       "imageId": "JarvanIV",
       "positions": [
         "정글"
@@ -1657,6 +1725,7 @@
     {
       "name": "Zac",
       "koreanName": "자크",
+      "gender": "무성",
       "imageId": "Zac",
       "positions": [
         "정글"
@@ -1682,6 +1751,7 @@
     {
       "name": "Karthus",
       "koreanName": "카서스",
+      "gender": "남성",
       "imageId": "Karthus",
       "positions": [
         "정글",
@@ -1706,6 +1776,7 @@
     {
       "name": "Kha'Zix",
       "koreanName": "카직스",
+      "gender": "무성",
       "imageId": "Khazix",
       "positions": [
         "정글"
@@ -1728,6 +1799,7 @@
     {
       "name": "Kayn",
       "koreanName": "케인",
+      "gender": "남성",
       "imageId": "Kayn",
       "positions": [
         "정글"
@@ -1753,6 +1825,7 @@
     {
       "name": "Kindred",
       "koreanName": "킨드레드",
+      "gender": "무성",
       "imageId": "Kindred",
       "positions": [
         "정글"
@@ -1776,6 +1849,7 @@
     {
       "name": "Trundle",
       "koreanName": "트런들",
+      "gender": "남성",
       "imageId": "Trundle",
       "positions": [
         "정글",
@@ -1803,6 +1877,7 @@
     {
       "name": "Fiddlesticks",
       "koreanName": "피들스틱",
+      "gender": "무성",
       "imageId": "Fiddlesticks",
       "positions": [
         "정글"
@@ -1828,6 +1903,7 @@
     {
       "name": "Hecarim",
       "koreanName": "헤카림",
+      "gender": "남성",
       "imageId": "Hecarim",
       "positions": [
         "정글"
@@ -1854,6 +1930,7 @@
     {
       "name": "Galio",
       "koreanName": "갈리오",
+      "gender": "남성",
       "imageId": "Galio",
       "positions": [
         "미드"
@@ -1878,6 +1955,7 @@
     {
       "name": "Naafiri",
       "koreanName": "나피리",
+      "gender": "여성",
       "imageId": "Naafiri",
       "positions": [
         "미드"
@@ -1902,6 +1980,7 @@
     {
       "name": "Neeko",
       "koreanName": "니코",
+      "gender": "여성",
       "imageId": "Neeko",
       "positions": [
         "미드",
@@ -1928,6 +2007,7 @@
     {
       "name": "Ryze",
       "koreanName": "라이즈",
+      "gender": "남성",
       "imageId": "Ryze",
       "positions": [
         "미드"
@@ -1949,6 +2029,7 @@
     {
       "name": "Lux",
       "koreanName": "럭스",
+      "gender": "여성",
       "imageId": "Lux",
       "positions": [
         "미드",
@@ -1975,6 +2056,7 @@
     {
       "name": "LeBlanc",
       "koreanName": "르블랑",
+      "gender": "여성",
       "imageId": "Leblanc",
       "positions": [
         "미드"
@@ -1999,6 +2081,7 @@
     {
       "name": "Lissandra",
       "koreanName": "리산드라",
+      "gender": "여성",
       "imageId": "Lissandra",
       "positions": [
         "미드"
@@ -2020,6 +2103,7 @@
     {
       "name": "Malzahar",
       "koreanName": "말자하",
+      "gender": "남성",
       "imageId": "Malzahar",
       "positions": [
         "미드"
@@ -2041,6 +2125,7 @@
     {
       "name": "Mel",
       "koreanName": "멜",
+      "gender": "여성",
       "imageId": "Mel",
       "positions": [
         "미드"
@@ -2065,6 +2150,7 @@
     {
       "name": "Veigar",
       "koreanName": "베이가",
+      "gender": "남성",
       "imageId": "Veigar",
       "positions": [
         "미드",
@@ -2088,6 +2174,7 @@
     {
       "name": "Vex",
       "koreanName": "벡스",
+      "gender": "여성",
       "imageId": "Vex",
       "positions": [
         "미드"
@@ -2110,6 +2197,7 @@
     {
       "name": "Vladimir",
       "koreanName": "블라디미르",
+      "gender": "남성",
       "imageId": "Vladimir",
       "positions": [
         "미드",
@@ -2135,6 +2223,7 @@
     {
       "name": "Viktor",
       "koreanName": "빅토르",
+      "gender": "남성",
       "imageId": "Viktor",
       "positions": [
         "미드"
@@ -2157,6 +2246,7 @@
     {
       "name": "Sylas",
       "koreanName": "사일러스",
+      "gender": "남성",
       "imageId": "Sylas",
       "positions": [
         "미드",
@@ -2184,6 +2274,7 @@
     {
       "name": "Syndra",
       "koreanName": "신드라",
+      "gender": "여성",
       "imageId": "Syndra",
       "positions": [
         "미드"
@@ -2206,6 +2297,7 @@
     {
       "name": "Ahri",
       "koreanName": "아리",
+      "gender": "여성",
       "imageId": "Ahri",
       "positions": [
         "미드"
@@ -2230,6 +2322,7 @@
     {
       "name": "Aurelion Sol",
       "koreanName": "아우렐리온 솔",
+      "gender": "남성",
       "imageId": "AurelionSol",
       "positions": [
         "미드"
@@ -2251,6 +2344,7 @@
     {
       "name": "Azir",
       "koreanName": "아지르",
+      "gender": "남성",
       "imageId": "Azir",
       "positions": [
         "미드"
@@ -2275,6 +2369,7 @@
     {
       "name": "Akali",
       "koreanName": "아칼리",
+      "gender": "여성",
       "imageId": "Akali",
       "positions": [
         "미드",
@@ -2298,6 +2393,7 @@
     {
       "name": "Akshan",
       "koreanName": "아크샨",
+      "gender": "남성",
       "imageId": "Akshan",
       "positions": [
         "미드"
@@ -2322,6 +2418,7 @@
     {
       "name": "Annie",
       "koreanName": "애니",
+      "gender": "여성",
       "imageId": "Annie",
       "positions": [
         "미드",
@@ -2347,6 +2444,7 @@
     {
       "name": "Anivia",
       "koreanName": "애니비아",
+      "gender": "여성",
       "imageId": "Anivia",
       "positions": [
         "미드"
@@ -2369,6 +2467,7 @@
     {
       "name": "Yasuo",
       "koreanName": "야스오",
+      "gender": "남성",
       "imageId": "Yasuo",
       "positions": [
         "미드"
@@ -2393,6 +2492,7 @@
     {
       "name": "Aurora",
       "koreanName": "오로라",
+      "gender": "여성",
       "imageId": "Aurora",
       "positions": [
         "미드",
@@ -2419,6 +2519,7 @@
     {
       "name": "Orianna",
       "koreanName": "오리아나",
+      "gender": "여성",
       "imageId": "Orianna",
       "positions": [
         "미드"
@@ -2442,6 +2543,7 @@
     {
       "name": "Yone",
       "koreanName": "요네",
+      "gender": "남성",
       "imageId": "Yone",
       "positions": [
         "미드",
@@ -2468,6 +2570,7 @@
     {
       "name": "Zaahen",
       "koreanName": "자헨",
+      "gender": "남성",
       "imageId": "Zaahen",
       "positions": [
         "미드"
@@ -2492,6 +2595,7 @@
     {
       "name": "Zed",
       "koreanName": "제드",
+      "gender": "남성",
       "imageId": "Zed",
       "positions": [
         "미드"
@@ -2513,6 +2617,7 @@
     {
       "name": "Zoe",
       "koreanName": "조이",
+      "gender": "여성",
       "imageId": "Zoe",
       "positions": [
         "미드"
@@ -2535,6 +2640,7 @@
     {
       "name": "Kassadin",
       "koreanName": "카사딘",
+      "gender": "남성",
       "imageId": "Kassadin",
       "positions": [
         "미드"
@@ -2559,6 +2665,7 @@
     {
       "name": "Cassiopeia",
       "koreanName": "카시오페아",
+      "gender": "여성",
       "imageId": "Cassiopeia",
       "positions": [
         "미드"
@@ -2581,6 +2688,7 @@
     {
       "name": "Katarina",
       "koreanName": "카타리나",
+      "gender": "여성",
       "imageId": "Katarina",
       "positions": [
         "미드"
@@ -2605,6 +2713,7 @@
     {
       "name": "Corki",
       "koreanName": "코르키",
+      "gender": "남성",
       "imageId": "Corki",
       "positions": [
         "미드"
@@ -2628,6 +2737,7 @@
     {
       "name": "Qiyana",
       "koreanName": "키아나",
+      "gender": "여성",
       "imageId": "Qiyana",
       "positions": [
         "미드"
@@ -2650,6 +2760,7 @@
     {
       "name": "Talon",
       "koreanName": "탈론",
+      "gender": "남성",
       "imageId": "Talon",
       "positions": [
         "미드",
@@ -2674,6 +2785,7 @@
     {
       "name": "Taliyah",
       "koreanName": "탈리야",
+      "gender": "여성",
       "imageId": "Taliyah",
       "positions": [
         "미드",
@@ -2701,6 +2813,7 @@
     {
       "name": "Twisted Fate",
       "koreanName": "트위스티드 페이트",
+      "gender": "남성",
       "imageId": "TwistedFate",
       "positions": [
         "미드"
@@ -2725,6 +2838,7 @@
     {
       "name": "Fizz",
       "koreanName": "피즈",
+      "gender": "남성",
       "imageId": "Fizz",
       "positions": [
         "미드"
@@ -2748,6 +2862,7 @@
     {
       "name": "Heimerdinger",
       "koreanName": "하이머딩거",
+      "gender": "남성",
       "imageId": "Heimerdinger",
       "positions": [
         "미드",
@@ -2775,6 +2890,7 @@
     {
       "name": "Hwei",
       "koreanName": "흐웨이",
+      "gender": "남성",
       "imageId": "Hwei",
       "positions": [
         "미드"
@@ -2801,6 +2917,7 @@
     {
       "name": "Nilah",
       "koreanName": "닐라",
+      "gender": "여성",
       "imageId": "Nilah",
       "positions": [
         "원딜"
@@ -2825,6 +2942,7 @@
     {
       "name": "Draven",
       "koreanName": "드레이븐",
+      "gender": "남성",
       "imageId": "Draven",
       "positions": [
         "원딜"
@@ -2847,6 +2965,7 @@
     {
       "name": "Lucian",
       "koreanName": "루시안",
+      "gender": "남성",
       "imageId": "Lucian",
       "positions": [
         "원딜"
@@ -2870,6 +2989,7 @@
     {
       "name": "Miss Fortune",
       "koreanName": "미스 포츈",
+      "gender": "여성",
       "imageId": "MissFortune",
       "positions": [
         "원딜"
@@ -2894,6 +3014,7 @@
     {
       "name": "Varus",
       "koreanName": "바루스",
+      "gender": "남성",
       "imageId": "Varus",
       "positions": [
         "원딜"
@@ -2918,6 +3039,7 @@
     {
       "name": "Vayne",
       "koreanName": "베인",
+      "gender": "여성",
       "imageId": "Vayne",
       "positions": [
         "원딜",
@@ -2944,6 +3066,7 @@
     {
       "name": "Samira",
       "koreanName": "사미라",
+      "gender": "여성",
       "imageId": "Samira",
       "positions": [
         "원딜"
@@ -2967,6 +3090,7 @@
     {
       "name": "Smolder",
       "koreanName": "스몰더",
+      "gender": "남성",
       "imageId": "Smolder",
       "positions": [
         "원딜"
@@ -2990,6 +3114,7 @@
     {
       "name": "Sivir",
       "koreanName": "시비르",
+      "gender": "여성",
       "imageId": "Sivir",
       "positions": [
         "원딜"
@@ -3012,6 +3137,7 @@
     {
       "name": "Aphelios",
       "koreanName": "아펠리오스",
+      "gender": "남성",
       "imageId": "Aphelios",
       "positions": [
         "원딜"
@@ -3034,6 +3160,7 @@
     {
       "name": "Ashe",
       "koreanName": "애쉬",
+      "gender": "여성",
       "imageId": "Ashe",
       "positions": [
         "원딜"
@@ -3058,6 +3185,7 @@
     {
       "name": "Yunara",
       "koreanName": "유나라",
+      "gender": "여성",
       "imageId": "Yunara",
       "positions": [
         "원딜"
@@ -3080,6 +3208,7 @@
     {
       "name": "Ezreal",
       "koreanName": "이즈리얼",
+      "gender": "남성",
       "imageId": "Ezreal",
       "positions": [
         "원딜"
@@ -3103,6 +3232,7 @@
     {
       "name": "Xayah",
       "koreanName": "자야",
+      "gender": "여성",
       "imageId": "Xayah",
       "positions": [
         "원딜"
@@ -3125,6 +3255,7 @@
     {
       "name": "Zeri",
       "koreanName": "제리",
+      "gender": "여성",
       "imageId": "Zeri",
       "positions": [
         "원딜"
@@ -3146,6 +3277,7 @@
     {
       "name": "Ziggs",
       "koreanName": "직스",
+      "gender": "남성",
       "imageId": "Ziggs",
       "positions": [
         "원딜",
@@ -3170,6 +3302,7 @@
     {
       "name": "Jhin",
       "koreanName": "진",
+      "gender": "남성",
       "imageId": "Jhin",
       "positions": [
         "원딜"
@@ -3193,6 +3326,7 @@
     {
       "name": "Jinx",
       "koreanName": "징크스",
+      "gender": "여성",
       "imageId": "Jinx",
       "positions": [
         "원딜"
@@ -3214,6 +3348,7 @@
     {
       "name": "Kaisa",
       "koreanName": "카이사",
+      "gender": "여성",
       "imageId": "Kaisa",
       "positions": [
         "원딜"
@@ -3237,6 +3372,7 @@
     {
       "name": "Kalista",
       "koreanName": "칼리스타",
+      "gender": "여성",
       "imageId": "Kalista",
       "positions": [
         "원딜"
@@ -3258,6 +3394,7 @@
     {
       "name": "Caitlyn",
       "koreanName": "케이틀린",
+      "gender": "여성",
       "imageId": "Caitlyn",
       "positions": [
         "원딜"
@@ -3279,6 +3416,7 @@
     {
       "name": "Kog'Maw",
       "koreanName": "코그모",
+      "gender": "무성",
       "imageId": "KogMaw",
       "positions": [
         "원딜"
@@ -3302,6 +3440,7 @@
     {
       "name": "Tristana",
       "koreanName": "트리스타나",
+      "gender": "여성",
       "imageId": "Tristana",
       "positions": [
         "원딜"
@@ -3326,6 +3465,7 @@
     {
       "name": "Twitch",
       "koreanName": "트위치",
+      "gender": "남성",
       "imageId": "Twitch",
       "positions": [
         "원딜"
@@ -3351,6 +3491,7 @@
     {
       "name": "Nami",
       "koreanName": "나미",
+      "gender": "여성",
       "imageId": "Nami",
       "positions": [
         "서포터"
@@ -3375,6 +3516,7 @@
     {
       "name": "Nautilus",
       "koreanName": "노틸러스",
+      "gender": "남성",
       "imageId": "Nautilus",
       "positions": [
         "서포터"
@@ -3398,6 +3540,7 @@
     {
       "name": "Rakan",
       "koreanName": "라칸",
+      "gender": "남성",
       "imageId": "Rakan",
       "positions": [
         "서포터"
@@ -3420,6 +3563,7 @@
     {
       "name": "Renata",
       "koreanName": "레나타 글라스크",
+      "gender": "여성",
       "imageId": "Renata",
       "positions": [
         "서포터"
@@ -3444,6 +3588,7 @@
     {
       "name": "Leona",
       "koreanName": "레오나",
+      "gender": "여성",
       "imageId": "Leona",
       "positions": [
         "서포터"
@@ -3468,6 +3613,7 @@
     {
       "name": "Rell",
       "koreanName": "렐",
+      "gender": "여성",
       "imageId": "Rell",
       "positions": [
         "서포터"
@@ -3492,6 +3638,7 @@
     {
       "name": "Lulu",
       "koreanName": "룰루",
+      "gender": "여성",
       "imageId": "Lulu",
       "positions": [
         "서포터"
@@ -3516,6 +3663,7 @@
     {
       "name": "Maokai",
       "koreanName": "마오카이",
+      "gender": "남성",
       "imageId": "Maokai",
       "positions": [
         "서포터",
@@ -3542,6 +3690,7 @@
     {
       "name": "Morgana",
       "koreanName": "모르가나",
+      "gender": "여성",
       "imageId": "Morgana",
       "positions": [
         "서포터"
@@ -3566,6 +3715,7 @@
     {
       "name": "Milio",
       "koreanName": "밀리오",
+      "gender": "남성",
       "imageId": "Milio",
       "positions": [
         "서포터"
@@ -3590,6 +3740,7 @@
     {
       "name": "Bard",
       "koreanName": "바드",
+      "gender": "무성",
       "imageId": "Bard",
       "positions": [
         "서포터"
@@ -3614,6 +3765,7 @@
     {
       "name": "Vel'Koz",
       "koreanName": "벨코즈",
+      "gender": "무성",
       "imageId": "Velkoz",
       "positions": [
         "서포터",
@@ -3640,6 +3792,7 @@
     {
       "name": "Braum",
       "koreanName": "브라움",
+      "gender": "남성",
       "imageId": "Braum",
       "positions": [
         "서포터"
@@ -3664,6 +3817,7 @@
     {
       "name": "Brand",
       "koreanName": "브랜드",
+      "gender": "남성",
       "imageId": "Brand",
       "positions": [
         "서포터",
@@ -3690,6 +3844,7 @@
     {
       "name": "Blitzcrank",
       "koreanName": "블리츠크랭크",
+      "gender": "무성",
       "imageId": "Blitzcrank",
       "positions": [
         "서포터"
@@ -3714,6 +3869,7 @@
     {
       "name": "Senna",
       "koreanName": "세나",
+      "gender": "여성",
       "imageId": "Senna",
       "positions": [
         "서포터",
@@ -3739,6 +3895,7 @@
     {
       "name": "Seraphine",
       "koreanName": "세라핀",
+      "gender": "여성",
       "imageId": "Seraphine",
       "positions": [
         "서포터",
@@ -3765,6 +3922,7 @@
     {
       "name": "Sona",
       "koreanName": "소나",
+      "gender": "여성",
       "imageId": "Sona",
       "positions": [
         "서포터"
@@ -3789,6 +3947,7 @@
     {
       "name": "Soraka",
       "koreanName": "소라카",
+      "gender": "여성",
       "imageId": "Soraka",
       "positions": [
         "서포터"
@@ -3813,6 +3972,7 @@
     {
       "name": "Swain",
       "koreanName": "스웨인",
+      "gender": "남성",
       "imageId": "Swain",
       "positions": [
         "서포터",
@@ -3839,6 +3999,7 @@
     {
       "name": "Thresh",
       "koreanName": "쓰레쉬",
+      "gender": "남성",
       "imageId": "Thresh",
       "positions": [
         "서포터"
@@ -3862,6 +4023,7 @@
     {
       "name": "Alistar",
       "koreanName": "알리스타",
+      "gender": "남성",
       "imageId": "Alistar",
       "positions": [
         "서포터"
@@ -3885,6 +4047,7 @@
     {
       "name": "Yuumi",
       "koreanName": "유미",
+      "gender": "여성",
       "imageId": "Yuumi",
       "positions": [
         "서포터"
@@ -3909,6 +4072,7 @@
     {
       "name": "Zyra",
       "koreanName": "자이라",
+      "gender": "여성",
       "imageId": "Zyra",
       "positions": [
         "서포터"
@@ -3932,6 +4096,7 @@
     {
       "name": "Janna",
       "koreanName": "잔나",
+      "gender": "여성",
       "imageId": "Janna",
       "positions": [
         "서포터"
@@ -3955,6 +4120,7 @@
     {
       "name": "Xerath",
       "koreanName": "제라스",
+      "gender": "남성",
       "imageId": "Xerath",
       "positions": [
         "서포터",
@@ -3981,6 +4147,7 @@
     {
       "name": "Zilean",
       "koreanName": "질리언",
+      "gender": "남성",
       "imageId": "Zilean",
       "positions": [
         "서포터"
@@ -4004,6 +4171,7 @@
     {
       "name": "Karma",
       "koreanName": "카르마",
+      "gender": "여성",
       "imageId": "Karma",
       "positions": [
         "서포터"
@@ -4028,6 +4196,7 @@
     {
       "name": "Taric",
       "koreanName": "타릭",
+      "gender": "남성",
       "imageId": "Taric",
       "positions": [
         "서포터"
@@ -4052,6 +4221,7 @@
     {
       "name": "Tahm Kench",
       "koreanName": "탐 켄치",
+      "gender": "남성",
       "imageId": "TahmKench",
       "positions": [
         "서포터",
@@ -4078,6 +4248,7 @@
     {
       "name": "Pyke",
       "koreanName": "파이크",
+      "gender": "남성",
       "imageId": "Pyke",
       "positions": [
         "서포터"
@@ -4101,6 +4272,7 @@
     {
       "name": "Pantheon",
       "koreanName": "판테온",
+      "gender": "남성",
       "imageId": "Pantheon",
       "positions": [
         "서포터",

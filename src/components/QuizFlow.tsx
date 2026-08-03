@@ -225,40 +225,11 @@ export default function QuizFlow() {
         body: JSON.stringify({ answers, freeText: extra }),
       });
 
-      const reader = res.body!.getReader();
-      const decoder = new TextDecoder();
-      let buffer = '';
-      let fullContent = '';
-
-      outer: while (true) {
-        const { done, value } = await reader.read();
-        if (done) break;
-        buffer += decoder.decode(value, { stream: true });
-        const lines = buffer.split('\n');
-        buffer = lines.pop() ?? '';
-        for (const line of lines) {
-          if (!line.startsWith('data: ')) continue;
-          const data = line.slice(6);
-          if (data === '[DONE]') break outer;
-          try {
-            const parsed = JSON.parse(data) as { text?: string; error?: string };
-            if (parsed.error) throw new Error(parsed.error);
-            if (parsed.text) fullContent += parsed.text;
-          } catch (e) {
-            if (e instanceof Error && !e.message.includes('JSON')) throw e;
-          }
-        }
+      const data = await res.json() as { recommendation?: Recommendation; error?: string };
+      if (!res.ok || !data.recommendation) {
+        throw new Error(data.error ?? '추천 결과를 받지 못했습니다.');
       }
-
-      const START = '<<RECOMMENDATION>>';
-      const END = '<<END_RECOMMENDATION>>';
-      const si = fullContent.indexOf(START);
-      const ei = fullContent.indexOf(END);
-      if (si !== -1 && ei !== -1) {
-        setRecommendation(JSON.parse(fullContent.slice(si + START.length, ei).trim()) as Recommendation);
-      } else {
-        throw new Error('추천 결과를 받지 못했습니다.');
-      }
+      setRecommendation(data.recommendation);
     } catch (err) {
       setError(err instanceof Error ? err.message : '오류가 발생했습니다.');
     } finally {

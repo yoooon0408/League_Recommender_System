@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
 import Anthropic from '@anthropic-ai/sdk';
 import { buildSystemPrompt } from '@/lib/prompts';
+import { detectGenderPreference, validateRecommendation } from '@/lib/validateRecommendation';
+import type { Recommendation } from '@/types';
 
 const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
 
@@ -67,6 +69,9 @@ function buildMessages(answers: string[], freeText: string): Anthropic.MessagePa
   ];
 }
 
+const START_MARKER = '<<RECOMMENDATION>>';
+const END_MARKER = '<<END_RECOMMENDATION>>';
+
 export async function POST(req: NextRequest) {
   try {
     const body = await req.json() as { answers?: string[]; freeText?: string };
@@ -76,46 +81,28 @@ export async function POST(req: NextRequest) {
     const messages = buildMessages(answers, freeText);
     const systemPrompt = buildSystemPrompt();
 
-    const stream = client.messages.stream({
+    const response = await client.messages.create({
       model: 'claude-haiku-4-5',
       max_tokens: 4096,
       system: systemPrompt,
       messages,
     });
 
-    const encoder = new TextEncoder();
-    const readable = new ReadableStream({
-      async start(controller) {
-        try {
-          for await (const chunk of stream) {
-            if (
-              chunk.type === 'content_block_delta' &&
-              chunk.delta.type === 'text_delta'
-            ) {
-              controller.enqueue(
-                encoder.encode(`data: ${JSON.stringify({ text: chunk.delta.text })}\n\n`)
-              );
-            }
-          }
-          controller.enqueue(encoder.encode('data: [DONE]\n\n'));
-        } catch (err) {
-          const message = err instanceof Error ? err.message : '서버 오류가 발생했습니다.';
-          controller.enqueue(
-            encoder.encode(`data: ${JSON.stringify({ error: message })}\n\n`)
-          );
-        } finally {
-          controller.close();
-        }
-      },
-    });
+    const fullContent = response.content
+      .map((block) => (block.type === 'text' ? block.text : ''))
+      .join('');
 
-    return new Response(readable, {
-      headers: {
-        'Content-Type': 'text/event-stream',
-        'Cache-Control': 'no-cache',
-        Connection: 'keep-alive',
-      },
-    });
+    const si = fullContent.indexOf(START_MARKER);
+    const ei = fullContent.indexOf(END_MARKER);
+    if (si === -1 || ei === -1) {
+      return NextResponse.json({ error: '추천 결과를 받지 못했습니다.' }, { status: 502 });
+    }
+
+    const raw = JSON.parse(fullContent.slice(si + START_MARKER.length, ei).trim()) as Recommendation;
+    const genderPreference = detectGenderPreference(freeText);
+    const recommendation = validateRecommendation(raw, genderPreference);
+
+    return NextResponse.json({ recommendation });
   } catch (err) {
     const message = err instanceof Error ? err.message : '서버 오류가 발생했습니다.';
     return NextResponse.json({ error: message }, { status: 500 });

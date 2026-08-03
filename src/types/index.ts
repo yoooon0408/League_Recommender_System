@@ -8,9 +8,12 @@ export interface Message {
 
 export type RiotClass = '암살자' | '전사' | '원거리' | '마법사' | '탱커' | '서포터';
 
+export type Gender = '남성' | '여성' | '무성';
+
 export interface ChampionData {
   name: string;
   koreanName: string;
+  gender: Gender;
   imageId: string;
   positions: Position[];
   riotClass: RiotClass;
