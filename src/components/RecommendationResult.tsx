@@ -13,6 +13,10 @@ const TYPE_IMAGE: Record<string, string> = {
   MSCE: '/types/MSCE.PNG',
   MTUE: '/types/MTUE.PNG',
   RTCF: '/types/RTCF.PNG',
+  MSUE: '/types/MSUE.PNG',
+  MTCE: '/types/MTCE.PNG',
+  MTCF: '/types/MTCF.PNG',
+  RTUE: '/types/RTUE.PNG',
 };
 
 const CODE_MEANINGS: Record<string, { en: string; ko: string }> = {
