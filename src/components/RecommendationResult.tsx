@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import type { Recommendation, RecommendedChampion } from '@/types';
 import { getPositionImage, getChampionImageUrl } from '@/lib/champions';
 
@@ -235,12 +236,14 @@ export default function RecommendationResult({ recommendation, onReset }: Props)
             </p>
             {/* 유형 이미지 */}
             {TYPE_IMAGE[lolMbti.code] && (
-              <div className="mb-3 w-1/2 mx-auto rounded-xl overflow-hidden border border-lol-gold/40">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
+              <div className="relative mb-3 w-1/2 mx-auto aspect-square rounded-xl overflow-hidden border border-lol-gold/40">
+                <Image
                   src={TYPE_IMAGE[lolMbti.code]}
                   alt={`${lolMbti.code} 유형 이미지`}
-                  className="w-full h-auto"
+                  fill
+                  sizes="(max-width: 640px) 50vw, 320px"
+                  className="object-cover"
+                  priority
                 />
               </div>
             )}
