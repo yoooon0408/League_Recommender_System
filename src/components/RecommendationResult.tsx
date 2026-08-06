@@ -17,6 +17,8 @@ const TYPE_IMAGE: Record<string, string> = {
   MTCE: '/types/MTCE.PNG',
   MTCF: '/types/MTCF.PNG',
   RTUE: '/types/RTUE.PNG',
+  RTUF: '/types/RTUF.PNG',
+  RTCE: '/types/RTCE.PNG',
 };
 
 const CODE_MEANINGS: Record<string, { en: string; ko: string }> = {
