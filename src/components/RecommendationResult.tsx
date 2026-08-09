@@ -21,6 +21,8 @@ const TYPE_IMAGE: Record<string, string> = {
   RTUF: '/types/RTUF.PNG',
   RTCE: '/types/RTCE.PNG',
   RSCF: '/types/RSCF.PNG',
+  RSUE: '/types/RSUE.PNG',
+  RSUF: '/types/RSUF.PNG',
 };
 
 const CODE_MEANINGS: Record<string, { en: string; ko: string }> = {
