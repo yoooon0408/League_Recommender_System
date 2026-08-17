@@ -1,14 +1,6 @@
 'use client';
 
 import QuizFlow from '@/components/QuizFlow';
-import AdUnit from '@/components/AdUnit';
-
-const AD_CLIENT = process.env.NEXT_PUBLIC_ADSENSE_CLIENT ?? '';
-const AD_SLOTS = {
-  top:   process.env.NEXT_PUBLIC_AD_SLOT_TOP   ?? '',
-  left:  process.env.NEXT_PUBLIC_AD_SLOT_LEFT  ?? '',
-  right: process.env.NEXT_PUBLIC_AD_SLOT_RIGHT ?? '',
-};
 
 export default function Home() {
 
@@ -20,13 +12,7 @@ export default function Home() {
         <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-lol-gold/5 rounded-full blur-3xl" />
       </div>
 
-      {/* 3단 레이아웃: 사이드바 광고 + 메인 + 사이드바 광고 */}
-      <div className="relative flex items-start justify-center gap-4 px-4 py-4 min-h-screen">
-
-        {/* 왼쪽 사이드바 광고 — 데스크톱(xl+)에서만 표시 */}
-        <aside className="hidden xl:flex flex-col items-center gap-4 flex-shrink-0 w-40 sticky top-4">
-          <AdUnit type="sidebar" slot={AD_SLOTS.left} clientId={AD_CLIENT} />
-        </aside>
+      <div className="relative flex items-start justify-center px-4 py-4 min-h-screen">
 
         {/* 메인 컨테이너 */}
         <div className="w-full max-w-2xl flex flex-col" style={{ height: '90vh' }}>
@@ -48,11 +34,6 @@ export default function Home() {
             </p>
           </div>
 
-          {/* 상단 배너 광고 — 모바일/태블릿에서만 표시 (xl에서는 사이드바로 대체) */}
-          <div className="xl:hidden flex-shrink-0 flex justify-center mb-3">
-            <AdUnit type="leaderboard" slot={AD_SLOTS.top} clientId={AD_CLIENT} className="max-w-full" />
-          </div>
-
           {/* 퀴즈 영역 */}
           <div className="flex-1 min-h-0 rounded-2xl gold-border bg-lol-navy overflow-hidden">
             <QuizFlow />
@@ -67,11 +48,6 @@ export default function Home() {
             </a>
           </div>
         </div>
-
-        {/* 오른쪽 사이드바 광고 — 데스크톱(xl+)에서만 표시 */}
-        <aside className="hidden xl:flex flex-col items-center gap-4 flex-shrink-0 w-40 sticky top-4">
-          <AdUnit type="sidebar" slot={AD_SLOTS.right} clientId={AD_CLIENT} />
-        </aside>
 
       </div>
     </div>
